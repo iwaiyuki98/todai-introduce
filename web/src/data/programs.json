@@ -1,0 +1,1637 @@
+[
+  {
+    "program_id": "ustep-001",
+    "name": "国立陽明交通大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 5,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "台湾。英語要件なし（学部による制限あり、Fact Sheet参照）"
+  },
+  {
+    "program_id": "ustep-002",
+    "name": "国立台湾大学 (NTU)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 72 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 20,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "台湾。3年生または4年生であること（入学時点）。中国語HSK5またはCEFR B1も可"
+  },
+  {
+    "program_id": "ustep-003",
+    "name": "アジア女性大学 (AUW)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 2,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "バングラデシュ。学部生のみ。秋学期からのみ申請可"
+  },
+  {
+    "program_id": "ustep-004",
+    "name": "上海交通大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 6,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "中国。中国語HSK5・CEFR C1も可。中国籍不可"
+  },
+  {
+    "program_id": "ustep-005",
+    "name": "清華大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 10,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "中国。英語要件なし。中国語HSK Band6(旧)or5(新)・CEFR C1も可。中国籍不可"
+  },
+  {
+    "program_id": "ustep-006",
+    "name": "浙江大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 88 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 6,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "中国。英語授業プログラム向け要件。中国籍不可。一部学部はより高いスコアが必要"
+  },
+  {
+    "program_id": "ustep-007",
+    "name": "南開大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 6,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "中国。中国語HSK4・CEFR B2も可。中国籍不可"
+  },
+  {
+    "program_id": "ustep-008",
+    "name": "南京大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 78 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 4,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "中国。中国語HSK5・CEFR C1も可。中国籍不可"
+  },
+  {
+    "program_id": "ustep-009",
+    "name": "復旦大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90 },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 10,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "中国。学部生のみ。中国籍不可（2027年春学期より）。中国語HSK level5(score above 210)も可"
+  },
+  {
+    "program_id": "ustep-010",
+    "name": "北京大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 14,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "中国。英語要件なし。中国語HSK6(各項目70点以上)も可"
+  },
+  {
+    "program_id": "ustep-011",
+    "name": "香港大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 93 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 8,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "香港。学部生のみ。一部学部はより高いスコアが必要"
+  },
+  {
+    "program_id": "ustep-012",
+    "name": "香港科技大学 (HKUST)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 6,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "香港。学部生のみ。School of Science/Engineering/Business and Management/Humanities and Social Scienceの科目を履修可能"
+  },
+  {
+    "program_id": "ustep-013",
+    "name": "O.P. ジンダル・グローバル大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 6,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "インド。学部生のみ。英語力証明の提出が必要。授業は英語で実施"
+  },
+  {
+    "program_id": "ustep-014",
+    "name": "インドネシア大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 2,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "インドネシア。学部生のみ。インドネシア語の授業も履修可"
+  },
+  {
+    "program_id": "ustep-015",
+    "name": "ガジャマダ大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 70 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 6,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "インドネシア。CEFR B1も可"
+  },
+  {
+    "program_id": "ustep-016",
+    "name": "高麗大学校",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 10,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "韓国。英語要件なし。語学証明書の提出が必要（韓国語スキル確認用）"
+  },
+  {
+    "program_id": "ustep-017",
+    "name": "ソウル大学校",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 88 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 8,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "韓国。韓国語TOPIK Level 5・CEFR C1も可"
+  },
+  {
+    "program_id": "ustep-018",
+    "name": "浦項工科大学校 (POSTECH)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 79 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 4,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "韓国"
+  },
+  {
+    "program_id": "ustep-019",
+    "name": "延世大学校",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 79 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 10,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "韓国。韓国語KLAT or TOPIK level 4・CEFR B2も可"
+  },
+  {
+    "program_id": "ustep-020",
+    "name": "マラヤ大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 6,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "マレーシア。CEFR B2も可"
+  },
+  {
+    "program_id": "ustep-021",
+    "name": "フィリピン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 6,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "フィリピン。英語要件なし。CEFR B1も可"
+  },
+  {
+    "program_id": "ustep-022",
+    "name": "シンガポール国立大学 (NUS)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 10,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "シンガポール。学部生のみ。英語要件なし。Faculty of Arts & Social Sciences/Engineering/Science/School of Computingのみ履修可"
+  },
+  {
+    "program_id": "ustep-023",
+    "name": "シンガポールマネージメント大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 93 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 4,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "シンガポール。学部生のみ。*New Scale: 5.0 → IELTS 22/4.5"
+  },
+  {
+    "program_id": "ustep-024",
+    "name": "ナンヤン工科大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 8,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "シンガポール。コース定員制限あり、柔軟な科目選択が必要"
+  },
+  {
+    "program_id": "ustep-025",
+    "name": "チュラロンコン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 79 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 6,
+    "regions": ["アジア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "タイ。一部プログラムはより高いスコアが必要。タイ語Thai**も可"
+  },
+  {
+    "program_id": "ustep-026",
+    "name": "サンパウロ大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 6,
+    "regions": ["南米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "ブラジル。英語要件なし。ポルトガル語・CEFR B1も可"
+  },
+  {
+    "program_id": "ustep-027",
+    "name": "チリ大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 2,
+    "regions": ["南米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "チリ。英語要件なし。スペイン語DELE・CEFR B1も可。大学レベル2年以上のスペイン語学習が必要"
+  },
+  {
+    "program_id": "ustep-028",
+    "name": "チリ・カトリック大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 75 }
+    ],
+    "quota": 6,
+    "regions": ["南米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "チリ。IELTS 6*も可。スペイン語DELE-SIELE・CEFR B2**も可。Duolingo 85以上も可"
+  },
+  {
+    "program_id": "ustep-029",
+    "name": "エル・コレヒオ・デ・メヒコ",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 2,
+    "regions": ["南米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "メキシコ。英語要件なし。スペイン語DELE・CEFR C1も可"
+  },
+  {
+    "program_id": "ustep-030",
+    "name": "メキシコ国立自治大学 (UNAM)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 10,
+    "regions": ["南米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "メキシコ。各学部独自の英語要件あり。スペイン語DELE-SIELEも可"
+  },
+  {
+    "program_id": "ustep-031",
+    "name": "エルサレム・ヘブライ大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 4,
+    "regions": ["中東"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "イスラエル。※2024-2025は派遣不可。2学期以上在籍済みであること"
+  },
+  {
+    "program_id": "ustep-032",
+    "name": "ボアジチ（ボスフォラス）大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 79 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 4,
+    "regions": ["中東"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "トルコ"
+  },
+  {
+    "program_id": "ustep-033",
+    "name": "ステレンボッシュ大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 72 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 4,
+    "regions": ["アフリカ"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "南アフリカ。本募集の追加校"
+  },
+  {
+    "program_id": "ustep-034",
+    "name": "トロント大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 89, "subscores": { "R": null, "L": null, "S": null, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 12,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "カナダ。TOEFL iBT Writing 21以上。学部生は1年以上在籍を推奨。*22/6.5は改訂後の要件"
+  },
+  {
+    "program_id": "ustep-035",
+    "name": "ビクトリア大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90, "subscores": { "R": 20, "L": 20, "S": 20, "W": 20 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 6,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "カナダ。B+平均以上の成績が必要。1年以上在籍済みであること"
+  },
+  {
+    "program_id": "ustep-036",
+    "name": "ブリティッシュ・コロンビア大学 (UBC)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90, "subscores": { "R": 22, "L": 22, "S": 21, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 10,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "カナダ。法学部はUSTEP経由では出願不可。1年以上英語プログラムで学修済みであること"
+  },
+  {
+    "program_id": "ustep-037",
+    "name": "マギル大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90, "subscores": { "R": 21, "L": 21, "S": 21, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 10,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "カナダ。学部生のみ。一部プログラムはより高いスコアが必要。医学部等出願不可"
+  },
+  {
+    "program_id": "ustep-038",
+    "name": "イリノイ大学アーバナ・シャンペーン校",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.5, "L": 6.5, "S": 6.5, "W": 6.5 } }
+    ],
+    "quota": 10,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アメリカ。一部カレッジはより高いスコアが必要。College of Business/Lawは制限あり"
+  },
+  {
+    "program_id": "ustep-039",
+    "name": "カリフォルニア大学サンタクルーズ校",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 12,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アメリカ。クォーター制"
+  },
+  {
+    "program_id": "ustep-040",
+    "name": "ジョンズ・ホプキンス大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 100, "subscores": { "R": 26, "L": 26, "S": 25, "W": 22 } },
+      { "test": "IELTS", "min_score": 7.0, "subscores": { "R": 7.0, "L": 7.0, "S": 7.0, "W": 7.0 } }
+    ],
+    "quota": 4,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アメリカ。学部生のみ。1年以上在籍済みであること。18歳以上"
+  },
+  {
+    "program_id": "ustep-041",
+    "name": "スウォスモアカレッジ",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 4,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アメリカ。学部生のみ。英語要件なし（ただし高い英語力が求められる）。秋学期からのみ申請可。2年在籍を推奨"
+  },
+  {
+    "program_id": "ustep-042",
+    "name": "ノースイースタン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 92, "subscores": { "R": 22, "L": 22, "S": 24, "W": 22 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 6,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アメリカ。1年以上在籍済みであること。最終学年は不可"
+  },
+  {
+    "program_id": "ustep-043",
+    "name": "ノースウェスタン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 9,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アメリカ。クォーター制。英語要件は明示なし（TOEFL/IELTSの証拠提出は必要）"
+  },
+  {
+    "program_id": "ustep-044",
+    "name": "ブランダイス大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90 },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.5, "L": 6.5, "S": 6.5, "W": 6.5 } }
+    ],
+    "quota": 4,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アメリカ。本募集の追加校。STEM系学部はスペースが限られる場合あり"
+  },
+  {
+    "program_id": "ustep-045",
+    "name": "プリンストン大学（学部）",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 100 },
+      { "test": "IELTS", "min_score": 7.0 }
+    ],
+    "quota": 4,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アメリカ。学部生のみ。3〜4年生であること（入学時点）。10年以上英語教育を受けた学生は免除の場合あり"
+  },
+  {
+    "program_id": "ustep-046",
+    "name": "ワシントン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 76 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 9,
+    "regions": ["北米"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アメリカ。クォーター制。UW到着時に2年以上の大学在籍が必要。College of Arts & Sciences経由で各学部の科目を履修可"
+  },
+  {
+    "program_id": "ustep-047",
+    "name": "アデレード大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 79, "subscores": { "R": 13, "L": 12, "S": 18, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 6,
+    "regions": ["オセアニア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "オーストラリア。TOEFL My Bestは不可。1年以上学修済みであること"
+  },
+  {
+    "program_id": "ustep-048",
+    "name": "オーストラリア国立大学 (ANU)",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80, "subscores": { "R": 20, "L": 18, "S": 18, "W": 20 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 8,
+    "regions": ["オセアニア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "オーストラリア。学部生のみ。*2027年1月以降開始に適用。1年以上在籍済みであること"
+  },
+  {
+    "program_id": "ustep-049",
+    "name": "クィーンズランド大学 (UQ)",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 87, "subscores": { "R": 19, "L": 19, "S": 19, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 8,
+    "regions": ["オセアニア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "オーストラリア。一部学部・科目はより高い要件。2年以上の英語プログラム在籍で免除の場合あり"
+  },
+  {
+    "program_id": "ustep-050",
+    "name": "シドニー大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 85, "subscores": { "R": 20, "L": 20, "S": 22, "W": 22 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 8,
+    "regions": ["オセアニア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "オーストラリア。TOEFL iBT Home Editionは2024/8/7以降不可。1年以上英語プログラムで学修済みで免除の場合あり。医・看・薬・歯・理学療法・獣医は交換留学不可"
+  },
+  {
+    "program_id": "ustep-051",
+    "name": "ニューサウスウェールズ大学 (UNSW)",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 12,
+    "regions": ["オセアニア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "オーストラリア。1.5年以上在籍済みであること。1年以上英語プログラムで学修済みで免除の場合あり"
+  },
+  {
+    "program_id": "ustep-052",
+    "name": "メルボルン大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 79, "subscores": { "R": 13, "L": 13, "S": 18, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 14,
+    "regions": ["オセアニア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "オーストラリア"
+  },
+  {
+    "program_id": "ustep-053",
+    "name": "モナシュ大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 79, "subscores": { "R": 13, "L": 12, "S": 18, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 8,
+    "regions": ["オセアニア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "オーストラリア。コースワークのみ。研究レベルの交換は不可"
+  },
+  {
+    "program_id": "ustep-054",
+    "name": "オークランド大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.0, "subscores": { "R": 5.5, "L": 5.5, "S": 5.5, "W": 5.5 } }
+    ],
+    "quota": 4,
+    "regions": ["オセアニア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "ニュージーランド。コースワークのみ"
+  },
+  {
+    "program_id": "ustep-055",
+    "name": "オタゴ大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.0, "subscores": { "R": 5.5, "L": 5.5, "S": 5.5, "W": 5.5 } }
+    ],
+    "quota": 6,
+    "regions": ["オセアニア"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "ニュージーランド。一部プログラムはより高いスコアが必要。Dunedinキャンパスのみ"
+  },
+  {
+    "program_id": "ustep-056",
+    "name": "コペンハーゲン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 10,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "デンマーク。2年以上在籍済みであること。一部科目はより高い要件"
+  },
+  {
+    "program_id": "ustep-057",
+    "name": "ヘルシンキ大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "IELTS", "min_score": 0 }
+    ],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "フィンランド。TOEFL B2・IELTS B2・CEFR B2が必要。法学部は1年以上の法学学修が必要。医学部・教育科学部は事前学修必要"
+  },
+  {
+    "program_id": "ustep-058",
+    "name": "エコール・ポリテクニーク",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 94, "subscores": { "R": 22, "L": 22, "S": 22, "W": 22 } },
+      { "test": "IELTS", "min_score": 6.0, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "フランス。フランス語TCF overall 400以上/DELF-DALF overall 50以上も可"
+  },
+  {
+    "program_id": "ustep-059",
+    "name": "グルノーブル・アルプ大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 42 },
+      { "test": "IELTS", "min_score": 5.0 }
+    ],
+    "quota": 10,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "フランス。フランス語CEFR B1**も可。医学部等は交換不可"
+  },
+  {
+    "program_id": "ustep-060",
+    "name": "ストラスブール大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "フランス。フランス語DELF-DALF/TCF/TEFが必要（B1必須、B2推奨）。1年以上在籍済みであること"
+  },
+  {
+    "program_id": "ustep-061",
+    "name": "パリ政治学院（シアンスポ）",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 100 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 10,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "フランス。Home Editionも可。フランス語TCF400/DELF-DIDA LF B2も可（学部）。大学院はTCF500/DELF-DIDA LF C1"
+  },
+  {
+    "program_id": "ustep-062",
+    "name": "ケルン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 72 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 8,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "ドイツ。ドイツ語CEFR B2**も可。経済学部はEconomics志望者に証明書提出が必要な場合あり"
+  },
+  {
+    "program_id": "ustep-063",
+    "name": "ベルリン自由大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 72 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 4,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "ドイツ。ドイツ語必要（人文社会科学はB2、自然科学はB1）。2学期以上在籍済みであること"
+  },
+  {
+    "program_id": "ustep-064",
+    "name": "ミュンヘン・ルートヴィヒ・マクシミリアン大学 (LMU)",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 4,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "ドイツ。ドイツ語B1以上必要（入学後ドイツ語B2レベルが求められる）。医学・薬学・獣医学は不可。2学期以上在籍済みであること"
+  },
+  {
+    "program_id": "ustep-065",
+    "name": "トリニティカレッジ・ダブリン",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90, "subscores": { "R": 21, "L": 21, "S": 21, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アイルランド。Band B (Standard Entry)のモジュールを履修可"
+  },
+  {
+    "program_id": "ustep-066",
+    "name": "ユニバーシティ・カレッジ・ダブリン (UCD)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90, "subscores": { "R": 19, "L": 19, "S": 19, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 8,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "アイルランド。College of Arts and Humanities/College of Social Sciences and Lawのプログラムに限定（法学部除く）。1年以上在籍済みであること"
+  },
+  {
+    "program_id": "ustep-067",
+    "name": "ローマ大学ラ・サピエンツァ",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 72 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 4,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "イタリア。イタリア語・CEFR B2も可。建築・薬学・医学・歯学・心理学は制限あり"
+  },
+  {
+    "program_id": "ustep-068",
+    "name": "フローニンゲン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90, "subscores": { "R": 21, "L": 21, "S": 21, "W": 23 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 4,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "オランダ。*TOEFL 90はtest from 2025/1(21.5)向け。CEFR B2 or C1も可。法・医は不可"
+  },
+  {
+    "program_id": "ustep-069",
+    "name": "ライデン大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80, "subscores": { "R": 20, "L": 20, "S": 20, "W": 20 } },
+      { "test": "IELTS", "min_score": 6.0, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "オランダ。※2024-25は派遣不可。一部科目はより高いスコアが必要"
+  },
+  {
+    "program_id": "ustep-070",
+    "name": "サンクトペテルブルク大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "IELTS", "min_score": 6.0 }
+    ],
+    "quota": 4,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "ロシア。※2024-25は派遣不可。ロシア語・CEFR B2も可"
+  },
+  {
+    "program_id": "ustep-071",
+    "name": "マドリード自治大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 4,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "スペイン。スペイン語・CEFR B1も可"
+  },
+  {
+    "program_id": "ustep-072",
+    "name": "ウプサラ大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 72 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "スウェーデン。CEFR B2も可。法学科目は2年以上の法学学修+4年生以上であること"
+  },
+  {
+    "program_id": "ustep-073",
+    "name": "スウェーデン王立工科大学 (KTH)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 72 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 14,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "スウェーデン。CEFR B2も可。2.5年以上在籍済みであること（Masterレベルの科目のみのため）。建築コースも履修可"
+  },
+  {
+    "program_id": "ustep-074",
+    "name": "ルンド大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 8,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "スウェーデン。IELTS 8.5/Writing 4.5・TOEFL Written test score 575 total 90等も可。スウェーデン語CEFR B2 or C1も可"
+  },
+  {
+    "program_id": "ustep-075",
+    "name": "ジュネーヴ大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 10,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "スイス。フランス語・CEFR B2も可。一部プログラムはより高いスコアが必要"
+  },
+  {
+    "program_id": "ustep-076",
+    "name": "スイス連邦工科大学チューリッヒ (ETH)",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80 },
+      { "test": "IELTS", "min_score": 5.5 }
+    ],
+    "quota": 18,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "スイス。1年間のみ申請可。ドイツ語・CEFR B2も可。コンピュータサイエンスの注意事項あり。3年生から開始を推奨"
+  },
+  {
+    "program_id": "ustep-077",
+    "name": "チューリッヒ大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90 },
+      { "test": "IELTS", "min_score": 6.5 }
+    ],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "スイス。*new score 4.5。ドイツ語・CEFR C1**も可（10-20歳の間に3年以上ドイツ語で教育を受けた場合免除）"
+  },
+  {
+    "program_id": "ustep-078",
+    "name": "ウォーリック大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 92, "subscores": { "R": 22, "L": 21, "S": 23, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。学部生のみ"
+  },
+  {
+    "program_id": "ustep-079",
+    "name": "エクセター大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 90, "subscores": { "R": 18, "L": 18, "S": 20, "W": 18 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 5.5, "L": 5.5, "S": 5.5, "W": 5.5 } }
+    ],
+    "quota": 8,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。学部生のみ。*Accepted qualificationsとminimum required scoresはFact Sheetとウェブサイト参照"
+  },
+  {
+    "program_id": "ustep-080",
+    "name": "グラスゴー大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80, "subscores": { "R": 19, "L": 17, "S": 17, "W": 20 } },
+      { "test": "IELTS", "min_score": 5.5, "subscores": { "R": 5.5, "L": 5.5, "S": 5.5, "W": 5.5 } }
+    ],
+    "quota": 4,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。TOEFL Overall 80, R19/L17/S17/W20。1年以上在籍済みであること。医学・歯学・獣医は不可"
+  },
+  {
+    "program_id": "ustep-081",
+    "name": "サウサンプトン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 92, "subscores": { "R": 22, "L": 21, "S": 23, "W": 21 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 8,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。学部生のみ。1-2年生は平均60%以上の成績が必要。一部学部は協定外"
+  },
+  {
+    "program_id": "ustep-082",
+    "name": "シェフィールド大学",
+    "faculties": ["全学部"],
+    "min_grade": 2,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 88, "subscores": { "R": 20, "L": 19, "S": 22, "W": 19 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 10,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。*TOEFL 88/4.5。各学部ごとに個別の要件あり"
+  },
+  {
+    "program_id": "ustep-083",
+    "name": "ダラム大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80, "subscores": { "R": 20, "L": 20, "S": 20, "W": 20 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 16,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。1年間のみ申請可。Academic Year制。*Tests from 2025/1(2/1, 4.5)向け要件。学部により異なる"
+  },
+  {
+    "program_id": "ustep-084",
+    "name": "マンチェスター大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 80, "subscores": { "R": 20, "L": 20, "S": 20, "W": 20 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。学部生のみ。IELTS 6.5未満は不可（2026年9月入学〜）。Humanities系はIELTS 6.5未満のスコアを受け付けない"
+  },
+  {
+    "program_id": "ustep-085",
+    "name": "ユニバーシティ・カレッジ・ロンドン (UCL)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 92, "subscores": { "R": 24, "L": 20, "S": 20, "W": 24 } },
+      { "test": "IELTS", "min_score": 6.5, "subscores": { "R": 6.0, "L": 6.0, "S": 6.0, "W": 6.0 } }
+    ],
+    "quota": 14,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。*要件は科目により異なる。工学部（CS除く）・Faculty of Mathematical & Physical Sciences・Arts & Sciences・ISPSのみ出願可"
+  },
+  {
+    "program_id": "ustep-086",
+    "name": "ロンドン大学東洋アフリカ学院 (SOAS)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 92, "subscores": { "R": 18, "L": 18, "S": 20, "W": 20 } },
+      { "test": "IELTS", "min_score": 6.0, "subscores": { "R": 5.5, "L": 5.5, "S": 5.5, "W": 5.5 } }
+    ],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。コースワークのみ"
+  },
+  {
+    "program_id": "ustep-087",
+    "name": "ロンドン・スクール・オブ・エコノミクス (LSE)",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [
+      { "test": "TOEFL_iBT", "min_score": 100, "subscores": { "R": 25, "L": 24, "S": 24, "W": 27 } },
+      { "test": "IELTS", "min_score": 7.0, "subscores": { "R": 7.0, "L": 7.0, "S": 7.0, "W": 7.0 } }
+    ],
+    "quota": 3,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "英国。学部生のみ。1年間のみ申請可。最大派遣者数6名。Department of Anthropologyのみ。2年以上在籍済みであること"
+  },
+  {
+    "program_id": "ustep-088",
+    "name": "ボン大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 6,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "ドイツ。CEFR B2*（ドイツ語）が必要。英語で開講される科目は限定的。学部生にはドイツ語の高い能力が推奨"
+  },
+  {
+    "program_id": "ustep-089",
+    "name": "ストックホルム大学",
+    "faculties": ["全学部"],
+    "min_grade": 1,
+    "max_grade": 4,
+    "language_requirements": [],
+    "quota": 4,
+    "regions": ["欧州"],
+    "deadlines": [
+      { "cycle": "秋募集", "date": "2026-11-01" }
+    ],
+    "source_url": "https://www.u-tokyo.ac.jp/adm/go-global/ja/program-list-USTEP.html",
+    "last_verified_date": "2026-03-30",
+    "notes": "スウェーデン。Fact Sheet参照。大学院生はMasterレベルの科目のみ。スウェーデン語*が必要な場合あり"
+  }
+]
